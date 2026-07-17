@@ -76,7 +76,7 @@ insurance-policy-management/
 
 ```bash
 git clone <repository-url>
-cd insurance-policy-management
+cd GET26040_FULLSTACK_ASSIGNMENT
 ```
 
 ---
